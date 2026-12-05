@@ -1,4 +1,9 @@
-/.gradle/
-/build/
-/run/
-/.idea/
+target/
+*.class
+*.jar
+*.jar.original
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

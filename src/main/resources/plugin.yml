@@ -1,0 +1,16 @@
+name: TransferablePets
+version: 1.0.5-FOLIA
+main: winterwolfsv.transferable_pets.TransferablePets
+api-version: 1.21.11
+# REQUIRED on Folia. We never use BukkitScheduler; all work runs on the correct scheduler (see Folia helper).
+folia-supported: true
+description: Transfer ownership of your leashed, tamed pets to another player on Shift + right-click. Folia 1.21.11 port of Transferable Pets; works together with TamableFoxes-Folia.
+website: https://github.com/WinterWolfSV/Transferable_Pets
+author: WinterWolfSV
+# Load after TamableFoxes-Folia if present, and recognize its tamed foxes. Works standalone too.
+softdepend: [ Tamablefoxes ]
+
+permissions:
+  transferablepets.transfer:
+    description: Allows transferring owned, leashed pets to another player on Shift + right-click.
+    default: true
